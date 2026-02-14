@@ -6,11 +6,11 @@ A static **Netflix-inspired landing page clone** built with **HTML5 and CSS3**, 
 ![](Screen.gif)
 
 ## Highlights
-- **Top Navigation** with logo, language button, and sign-in button  
-- **Hero Section** with layered background overlay and email input area  
-- **Feature and Information Sections** presenting TV viewing, mobile downloads, device compatibility, and kids profiles 
-- **Embedded Videos** integrated within TV and device mockups  
-- **FAQ Section Layout** designed as expandable-style interface elements (visual only)  
+- **Top navigation** with logo, language button, and sign-in button  
+- **Hero section** with layered background overlay and email input area  
+- **Feature and information sections** presenting TV viewing, mobile downloads, device compatibility, and kids profiles 
+- **Embedded videos** integrated within TV and device mockups  
+- **FAQ section layout** designed as expandable-style interface elements (visual only)  
 - **Footer** containing grouped informational link columns  
 
 ## Technologies Used
